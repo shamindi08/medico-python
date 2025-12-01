@@ -1,0 +1,53 @@
+# Development and Testing Dependencies
+# Install with: pip install -r requirements-dev.txt
+
+# Include base requirements
+-r requirements.txt
+
+# Testing
+pytest==8.0.0
+pytest-asyncio==0.23.4
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.26.0  # For testing async endpoints
+
+# Code Quality
+black==24.1.1  # Code formatter
+flake8==7.0.0  # Linter
+isort==5.13.2  # Import sorter
+mypy==1.8.0  # Type checker
+pylint==3.0.3  # Advanced linter
+
+# Type Stubs
+types-requests==2.31.0.20240125
+
+# Development Tools
+ipython==8.20.0  # Enhanced Python shell
+jupyter==1.0.0  # Jupyter notebooks
+notebook==7.0.7
+
+# Debugging
+ipdb==0.13.13  # IPython debugger
+pdbpp==0.10.3  # Enhanced debugger
+
+# Documentation
+mkdocs==1.5.3
+mkdocs-material==9.5.6
+
+# Performance Profiling
+memory-profiler==0.61.0
+py-spy==0.3.14
+
+# Optional: MongoDB (uncomment if needed)
+# pymongo==4.6.1
+# motor==3.3.2  # Async MongoDB driver
+
+# Optional: Advanced ML (uncomment if needed)
+# xgboost==2.0.3
+# lightgbm==4.3.0
+# catboost==1.2.2
+
+# Optional: Data Visualization
+# matplotlib==3.8.2
+# seaborn==0.13.1
+# plotly==5.18.0
